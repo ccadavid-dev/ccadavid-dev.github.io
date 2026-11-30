@@ -123,18 +123,6 @@
       </section>
     </main>
   </div>
-  <script>
-    const copyButton = document.querySelector('.email-copy');
-    const copyStatus = document.querySelector('#copy-status');
-
-    copyButton.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(copyButton.dataset.email);
-        copyStatus.textContent = 'Correo copiado al portapapeles.';
-      } catch {
-        copyStatus.textContent = 'No se pudo copiar el correo. Intentá nuevamente.';
-      }
-    });
-  </script>
+  <script src="assets/cv.js"></script>
 </body>
 </html>
