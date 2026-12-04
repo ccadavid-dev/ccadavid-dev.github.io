@@ -18,8 +18,8 @@ function showCopyStatus(message) {
 copyButton.addEventListener('click', async () => {
   try {
     await navigator.clipboard.writeText(copyButton.dataset.email);
-    showCopyStatus('Correo copiado al portapapeles.');
+    showCopyStatus(copyButton.dataset.copySuccess);
   } catch {
-    showCopyStatus('No se pudo copiar el correo. Intentá nuevamente.');
+    showCopyStatus(copyButton.dataset.copyFailure);
   }
 });
